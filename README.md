@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Aditya Kumar, Backend and Distributed Systems"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9e7a6a,50:99525c,100:774e5c&height=120&section=header&text=Aditya%20Kumar&fontSize=70&fontColor=ffffff&fontAlign=50&fontAlignY=40&animation=fadeIn" width="100%" alt="Aditya Kumar"/>
 </div>
 
 <h3 align="center">
