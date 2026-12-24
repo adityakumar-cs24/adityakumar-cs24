@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aditya%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Distributed%20Systems&descAlignY=58" width="100%" alt="Aditya Kumar, Backend and Distributed Systems" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2563eb,100:7c3aed&height=240&animation=fadeIn&section=header&text=Aditya%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20Distributed%20Systems&descAlignY=58" width="100%" alt="Aditya Kumar, Backend and Distributed Systems" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
   <a href="https://codolio.com/profile/Adityakumar_cs24"><img src="https://img.shields.io/badge/Codolio-F97316?style=for-the-badge" alt="Codolio" /></a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:36BCF7,100:0f2027&height=3" width="100%" alt="" />
 
 ## 👨‍💻 About Me
 
@@ -26,7 +26,7 @@ class AdityaKumar {
 }
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:36BCF7,100:0f2027&height=3" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -61,7 +61,7 @@ class AdityaKumar {
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:36BCF7,100:0f2027&height=3" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -71,7 +71,7 @@ class AdityaKumar {
   <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,git,github,docker,githubactions,postman,jest&perline=11" alt="React, HTML, CSS, Tailwind, Vite, Git, GitHub, Docker, GitHub Actions, Postman, Jest" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:36BCF7,100:0f2027&height=3" width="100%" alt="" />
 
 ## 🏆 Achievements
 
@@ -79,7 +79,7 @@ class AdityaKumar {
 |:---:|:---:|:---:|:---:|
 | Rank **1601** of 35,000+<br/>Weekly Contest 505 | **1,000+** problems<br/>across platforms | Adobe University 2026<br/>Google Big Code 2026 | Problem Solving<br/>SQL (Intermediate) |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:36BCF7,100:0f2027&height=3" width="100%" alt="" />
 
 ## 📊 GitHub Activity
 
@@ -90,5 +90,13 @@ class AdityaKumar {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityakumar-cs24&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adityakumar-cs24/adityakumar-cs24/output/github-snake-dark.svg" width="100%" alt="Snake eating my contributions" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f2027&height=120&section=footer" width="100%" alt="" />
 </p>
