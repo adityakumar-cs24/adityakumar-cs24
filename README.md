@@ -1,91 +1,73 @@
 <h1 align="center">Hi 👋, I'm Aditya Kumar</h1>
 
-<h3 align="center">
-  A Passionate Web Developer From India 🇮🇳
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Code.+Learn.+Build.+Repeat.;Consistency+Over+Motivation;Growth+Is+a+Daily+Process&center=true&width=600&height=50">
-</p>
+<h3 align="center">Computer Science Undergraduate | Backend & Distributed Systems</h3>
 
 ---
 
 ## 💫 About Me
 
-🎓 Computer Science undergraduate passionate about building **scalable, efficient, and real-world applications** using clean and maintainable code.
+🎓 B.Tech Computer Science student at **GLA University, Mathura** (2024 – 2028)
 
-💻 Strong foundation in **Java and Python** for problem-solving and backend logic, along with **HTML, CSS, and JavaScript** for crafting responsive user interfaces.
+⚙️ I build backend systems with a focus on **concurrency, fault tolerance and real-time synchronization**
 
-🗄️ Experienced with **SQL and Oracle Live SQL** for database design, querying, and data handling.
-
-📈 Focused on continuous improvement through **DSA practice, backend fundamentals**, and real-world projects.
+🧠 Solved **1,000+ coding problems** across LeetCode, Codeforces, GFG and other platforms
 
 ---
 
-## 🚀 Current Focus
+## 🚀 Featured Projects
 
-- 🔹 Mastering Java & Python fundamentals  
-- 🔹 Practicing DSA & competitive problem solving  
-- 🔹 Building frontend & database-driven projects  
-- 🔹 Exploring full-stack development  
+### 🎟️ [SeatSync](https://github.com/adityakumar-cs24/SeatSync) – Real-Time Ticket Booking Backend
+`Node.js` `Express.js` `PostgreSQL` `Redis` `Socket.IO` `BullMQ` `Docker`
 
----
+- **Concurrency-safe seat reservation:** exactly one successful booking among 500 concurrent users competing for the same seat
+- **Idempotent** booking and payment workflows, Redis Lua rate limiting and load shedding
+- Around 60 integration tests, plus k6 load testing
 
-## 🌐 Socials
+### 📝 [Collab Editor](https://github.com/adityakumar-cs24/collab-editor) – Real-Time Collaborative Editing Engine
+`TypeScript` `Node.js` `WebSocket` `PostgreSQL` `CRDT` `IndexedDB` `Vitest`
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/5wU9n5Q7)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/aditya_._.pandey)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-kumar-6971a831b/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Eduaditya3)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aditya.cse24@gmail.com)
+- **RGA CRDT built from scratch** for deterministic convergence across replicas
+- **Offline recovery** with version vectors, write-ahead storage and reconnection
+- 196 documented tests, including property-based and multi-replica simulations
 
 ---
 
 ## 💻 Tech Stack
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
+**Languages:** Java, Python, JavaScript, TypeScript, SQL, C
+
+**CS Fundamentals:** DSA, Complexity Analysis, OOP & Design, DBMS, Operating Systems, Computer Networks
+
+**Backend:** Node.js, Express.js, REST APIs, WebSocket, Socket.IO, JWT
+
+**Databases:** PostgreSQL, MySQL, MongoDB, Redis
+
+**Frontend:** React.js, HTML5, CSS3, Tailwind CSS, Vite
+
+**Tools & Testing:** Git, GitHub, Docker, GitHub Actions, Postman, Jest, Supertest, Vitest, fast-check, k6
+
+---
+
+## 🏆 Achievements
+
+- **LeetCode Weekly Contest 505:** global rank **1601** among 35,000+ participants (top 5%)
+- **Hackathons:** Adobe University Hackathon 2026, Google Big Code Challenge 2026 and college hackathons
+- **HackerRank:** Problem Solving (Intermediate), SQL (Intermediate)
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-kumar-6971a831b/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aditya.cse24@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://portfolio-theta-dun-16.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/Adityakumar_cs24/)
+[![Codolio](https://img.shields.io/badge/Codolio-orange)](https://codolio.com/profile/Adityakumar_cs24)
 
 ---
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=adityakumar-cs24&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=adityakumar-cs24&theme=blue-green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=adityakumar-cs24&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Streak](https://nirzak-streak-stats.vercel.app/?user=adityakumar-cs24&theme=blue-green&hide_border=false)
 
-
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=adityakumar-cs24&theme=blue-green&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
----
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=adityakumar-cs24&limit=5&theme=blue-green&combine_all_yearly_contributions=true)
-
-
----
-[![](https://visitcount.itsvg.in/api?id=adityakumar-cs24&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM -->
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adityakumar-cs24&theme=blue-green&hide_border=false&layout=compact)
